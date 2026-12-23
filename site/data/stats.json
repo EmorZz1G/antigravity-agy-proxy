@@ -1,19 +1,19 @@
 {
   "extension": "EmorZz1G.antigravity-agy-proxy",
   "repository": "https://github.com/EmorZz1G/antigravity-agy-proxy",
-  "generatedAt": "2026-12-23T05:48:13.485Z",
+  "generatedAt": "2026-12-23T15:41:17.272Z",
   "summary": {
-    "openvsxTotal": 385,
+    "openvsxTotal": 389,
     "marketplaceInstall": 62,
-    "marketplaceDownload": 107,
+    "marketplaceDownload": 108,
     "marketplaceUpdate": 0,
-    "marketplaceCombined": 169,
-    "combinedInstalls": 447,
-    "combinedAll": 554,
+    "marketplaceCombined": 170,
+    "combinedInstalls": 451,
+    "combinedAll": 559,
     "openvsxVersion": "0.1.2",
     "marketplaceVersion": "0.1.2",
     "githubStars": 2,
-    "lastUpdated": "2026-12-23T05:48:13.485Z"
+    "lastUpdated": "2026-12-23T15:41:17.272Z"
   },
   "milestones": [
     {
@@ -608,12 +608,12 @@
     },
     {
       "date": "2026-12-23",
-      "openvsx": 1,
+      "openvsx": 6,
       "mpInstallTotal": 62,
-      "mpDownloadTotal": 107,
+      "mpDownloadTotal": 108,
       "mpUpdateTotal": 0,
       "mpInstall": 3,
-      "mpDownload": 1,
+      "mpDownload": 2,
       "mpUpdate": 0
     }
   ],
@@ -1039,6 +1039,14 @@
       "openvsxTotal": 385,
       "mpInstall": 62,
       "mpDownload": 107,
+      "mpUpdate": 0,
+      "githubStars": 2
+    },
+    {
+      "ts": "2026-12-23T15:41:17.272Z",
+      "openvsxTotal": 389,
+      "mpInstall": 62,
+      "mpDownload": 108,
       "mpUpdate": 0,
       "githubStars": 2
     }
